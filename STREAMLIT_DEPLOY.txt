@@ -1,5 +1,22 @@
-Deploy this app on Streamlit Community Cloud
-============================================
+ALWAYS-ON PDF URL (no sleep, no Streamlit needed)
+=================================================
+Share this link anytime; it never shuts down:
+
+  Direct PDF (view/download):
+  https://github.com/SaiCIAI9/Athena-Deck/raw/main/assets/ciATHENA%20-%20Introduction_MS.pdf
+
+  Web page with PDF viewer (after enabling GitHub Pages):
+  https://saciai9.github.io/Athena-Deck/
+
+To enable the web page:
+  - Repo: GitHub.com > SaiCIAI9/Athena-Deck > Settings > Pages
+  - Source: Deploy from a branch
+  - Branch: main, folder: / (root), Save
+  - After a minute, the link above will work.
+
+
+STREAMLIT APP (optional; free tier sleeps when idle)
+====================================================
 
 1. Go to https://share.streamlit.io and sign in with GitHub.
 
@@ -12,7 +29,12 @@ Deploy this app on Streamlit Community Cloud
 
 4. Click "Deploy". Wait a few minutes.
 
-5. Your app will be at a URL like: https://<your-app-name>.streamlit.app
-   Share this link so external users can view the PDF.
+5. Your app URL: https://<your-app-name>.streamlit.app
 
-No secrets or environment variables are required for this app.
+No secrets or environment variables are required.
+
+Keep Streamlit app from sleeping (optional):
+  - Use UptimeRobot (free): https://uptimerobot.com
+    Create a monitor with your app URL, set interval to 5 minutes.
+  - Or use cron-job.org to hit your app URL every 5–10 minutes.
+  Note: Free tier may still spin down; the direct PDF URL above is always on.
