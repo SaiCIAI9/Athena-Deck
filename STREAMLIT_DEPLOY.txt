@@ -1,0 +1,18 @@
+Deploy this app on Streamlit Community Cloud
+============================================
+
+1. Go to https://share.streamlit.io and sign in with GitHub.
+
+2. Click "New app".
+
+3. Fill in:
+   - Repository: SaiCIAI9/Athena-Deck
+   - Branch: main
+   - Main file path: streamlit_pdf_viewer.py
+
+4. Click "Deploy". Wait a few minutes.
+
+5. Your app will be at a URL like: https://<your-app-name>.streamlit.app
+   Share this link so external users can view the PDF.
+
+No secrets or environment variables are required for this app.
